@@ -4,9 +4,9 @@
 <img width="800" height="490" alt="image" src="https://github.com/user-attachments/assets/0348770b-eaff-4351-8388-164206d066b8" />
 
 <p align="center">
-<a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser&label=%E2%80%94%20%E1%A8%B3%E0%AC%93%20.&labelColor=%23e58db4&countColor=%23d9e3f0&style=plastic" /></a> </p>
+<a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser&label=%CB%97%CB%8B%CB%8F%24%CB%8E%CB%8A%CB%97&labelColor=%23cccde9&countColor=%23ffffff&style=plastic&labelStyle=lower" /></a></a> </p>
  <p align="center"> 
-<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/8e5ca607-1706-4d43-ad45-1d7fdf9632c6" />
+<img width="50" height="50" alt="tumblr_461a95cc19690589432cffd026b03a6d_06e03473_75" src="https://github.com/user-attachments/assets/7de87c77-d7dd-4030-8e4b-b32d7fd16bfa" />
   ⠀  ˳⠀⠀⠀corvidae , crow/cory⠀⠀ノ⠀⠀5teen .⠀ 𖹭
  </p> 
 <p align="center">
