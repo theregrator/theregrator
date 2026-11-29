@@ -1,11 +1,13 @@
 <p align="center">
-<img width="2048" height="157" alt="image" src="https://github.com/user-attachments/assets/b6e1020a-ec4d-4c60-b000-9fadf45d508f" />
- <img width="613" height="613" alt="image" src="https://github.com/user-attachments/assets/242fb0cf-f766-4218-bf85-65dda36e420b" />
+<img width="1500" height="517" alt="image" src="https://github.com/user-attachments/assets/5a2f2048-d243-401d-87bc-57c410287972" />
+
+<img width="800" height="490" alt="image" src="https://github.com/user-attachments/assets/0348770b-eaff-4351-8388-164206d066b8" />
+
 <p align="center">
 <a href="https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser&label=%E2%80%94%20%E1%A8%B3%E0%AC%93%20.&labelColor=%23e58db4&countColor=%23d9e3f0&style=plastic" /></a> </p>
  <p align="center"> 
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/5b1fabec-5d3f-446e-873f-e6cb0e15c296" />
-  ⠀  ˳⠀⠀⠀sunkissed , sun/sunny⠀⠀ノ⠀⠀5teen .⠀ 𖹭
+<img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/8e5ca607-1706-4d43-ad45-1d7fdf9632c6" />
+  ⠀  ˳⠀⠀⠀corvidae , crow/cory⠀⠀ノ⠀⠀5teen .⠀ 𖹭
  </p> 
 <p align="center">
   . . .　<𝟑⠀⠀⠀⠀†　⠀𓏼⠀　i'm so cringe,,𓈒ㅤㅤ
@@ -14,10 +16,10 @@
  <p align="center">
   ✦︎ㅤㅤ<b>usually offtab</b>⠀⠀⏝⠀⠀<u>__w2int__</u>　⠀゛ ⸝⸝ .ᐟ ⋆ <br></p>
     <p align="center">
- <a href="https://propertyoftheking.atabook.org" hidden>sign ata!!</a>⠀⠀,⠀⠀<a href="https://pronouns.cc/@sleepyyy" hidden>pronouns.cc !</a>⠀⠀,⠀⠀<a href="https://p4wsie.straw.page"hidden>strawpage !</a>
+ <a href="https://pronouns.cc/@sleepyyy" hidden>pronouns.cc !</a>⠀⠀,⠀⠀<a href="https://p4wsie.straw.page"hidden>strawpage !</a>
 </p>
 <p align="center">
-** the name sunkissed is an online alias <br>
+** the name crow is an online alias <br>
 preferably you call me it when we are in-game, thanks !
 </p>
 <p align="center">
@@ -27,35 +29,11 @@ preferably you call me it when we are in-game, thanks !
 
 
 <p align="center">
-<img width="2048" height="255" alt="image" src="https://github.com/user-attachments/assets/0d0575f7-e07c-4d45-b6b2-b89da6f8ba29" />
-</p>
-<p align="center">
-  <img width="150" height="20" alt="blinkiesCafe-QS" src="https://github.com/user-attachments/assets/e2468701-dbd0-4b6b-8b4f-a3d5ccbaf522" /> <br>
+  <img width="1337" height="193" alt="image" src="https://github.com/user-attachments/assets/3e85cbfa-021b-4085-ba11-3696b3c7e202" /> <br>
 💚; I am actively scanning the area, spectating people!<br>
 💛; Likely off-tab, just give me a whisp if you wanna int!<br>
 ❤️; Most likely AFK/Not at my desktop! <br>
  </p>
-
-<p align="center">
-<img width="2048" height="255" alt="image" src="https://github.com/user-attachments/assets/da6fc53d-7274-4e00-b663-cdb16e066d20" />
-<p align="center">
-  <img width="150" height="20" alt="blinkiesCafe-cq" src="https://github.com/user-attachments/assets/56afd40d-9995-4df3-a7da-3f71ac6f291e" />
-<img width="150" height="20" alt="blinkiesCafe-98" src="https://github.com/user-attachments/assets/2a2520ee-6940-4af9-8c45-82b695a2316d" /> <br>
-════════════════════════════════════<br>
-✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　⁺ 　 . ✦ . 　<br>
-︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹<br>
-<p align="center">✦ . if im nowhere to be found in my default spawn points, consider checking this area</p>
-<p align="center"><img width="250" height="211" alt="image" src="https://github.com/user-attachments/assets/80eeccee-9d5a-4fd3-9e34-8ed33cd03135" /></p>
-<p align="center">✦ . I'M SORRY IF IM NOT AS AFFECTIONATE SOMETIMESSS </p>
-<p align="center">✦ . IM SUPER FREAKING SHY 💔🥀 </p>
-<p align="center">✦ . my humor can be offensive at times, i tend to tease and jokingly bully once we're close enough</p>
-<p align="center">✦ . please tell me if youre sensitive to stuff like that <3</p>
-<p align="center">✦ . may or may not be a fictkin,, not sure,, kinda new to the term and the concept,,</p>
-<p align="center">✦ . im not very social, a good amount of the time, i use non-verbal/non-typing cues,,</p>
-<p align="center">✦ . so sorry if they're hard to understand :( </p>
-<p align="center">✦ . ps; im not a yume, i just really like alyosha </p>
-<img width="2048" height="157" alt="image" src="https://github.com/user-attachments/assets/c793cac5-dc59-4de8-b189-68ff0f45ef34" />
-<p align="center"><img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/abb94195-249c-46b9-8a40-30b50cf067c4" />
 
 
 
