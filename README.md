@@ -23,8 +23,8 @@
 preferably you call me it when we are in-game, thanks !
 </p>
 <p align="center">
-<img width="120" height="60" alt="tumblr_9855c20b9cc9483b6ec2579b1d7cbc83_9b6a5f2e_100" src="https://github.com/user-attachments/assets/3656bcf2-8d58-4e60-8363-1c92df647832" />ㅤㅤ⠀⏝⠀ㅤㅤ
-<img width="120" height="60" alt="tumblr_e8a10eadf3681ad9483c74931efd55b5_5dede0e8_100" src="https://github.com/user-attachments/assets/cc9ec6a3-4f7f-4d7d-82ff-35d144d9f19d" />
+<img width="120" height="60" alt="image" src="https://github.com/user-attachments/assets/26ec9253-7af8-4e22-90a1-0772a7e267e6" />ㅤㅤ⠀⏝⠀ㅤㅤ
+<img width="120" height="60" alt="stamp" src="https://github.com/user-attachments/assets/d090aa43-2eb5-4f81-97af-6a3b06693701" />
 
 
 
