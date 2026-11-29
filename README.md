@@ -6,12 +6,12 @@
 <p align="center">
 <a href="https://visitorbadge.io//status?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser"><img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fsunkissedloser&label=%CB%97%CB%8B%CB%8F%24%CB%8E%CB%8A%CB%97&labelColor=%23cccde9&countColor=%23ffffff&style=plastic&labelStyle=lower" /></a></a> </p>
  <p align="center"> 
-<img width="50" height="50" alt="tumblr_461a95cc19690589432cffd026b03a6d_06e03473_75" src="https://github.com/user-attachments/assets/7de87c77-d7dd-4030-8e4b-b32d7fd16bfa" />
+<img width="30" height="30" alt="tumblr_461a95cc19690589432cffd026b03a6d_06e03473_75" src="https://github.com/user-attachments/assets/7de87c77-d7dd-4030-8e4b-b32d7fd16bfa" />
   ⠀  ˳⠀⠀⠀corvidae , crow/cory⠀⠀ノ⠀⠀5teen .⠀ 𖹭
  </p> 
 <p align="center">
   . . .　<𝟑⠀⠀⠀⠀†　⠀𓏼⠀　i'm so cringe,,𓈒ㅤㅤ
-   <img width="20" height="20" alt="Qpvgma1" src="https://github.com/user-attachments/assets/9a48b703-9439-4598-8c64-316e22dfd8b4" />
+   <img width="20" height="20" alt="gS2LprJ" src="https://github.com/user-attachments/assets/5c97ba9c-2785-4c59-8457-80027b1d0d8b" />
 </p>
  <p align="center">
   ✦︎ㅤㅤ<b>usually offtab</b>⠀⠀⏝⠀⠀<u>__w2int__</u>　⠀゛ ⸝⸝ .ᐟ ⋆ <br></p>
