@@ -19,9 +19,8 @@
  <a href="https://pronouns.cc/@sleepyyy" hidden>pronouns.cc !</a>⠀⠀,⠀⠀<a href="https://corvidz.straw.page"hidden>strawpage !</a>
 </p>
 <p align="center">
-** the name crow is an online alias <br>
-preferably you call me it when we are in-game, thanks !
-</p>
+** NOT a Pantalone kinnie <br> !
+i just happen to really like his lore</p>
 <p align="center">
 <img width="120" height="60" alt="image" src="https://github.com/user-attachments/assets/26ec9253-7af8-4e22-90a1-0772a7e267e6" />ㅤㅤ⠀⏝⠀ㅤㅤ
 <img width="120" height="60" alt="stamp" src="https://github.com/user-attachments/assets/d090aa43-2eb5-4f81-97af-6a3b06693701" />
