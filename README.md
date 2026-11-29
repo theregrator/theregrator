@@ -16,7 +16,7 @@
  <p align="center">
   ✦︎ㅤㅤ<b>usually offtab</b>⠀⠀⏝⠀⠀<u>__w2int__</u>　⠀゛ ⸝⸝ .ᐟ ⋆ <br></p>
     <p align="center">
- <a href="https://pronouns.cc/@sleepyyy" hidden>pronouns.cc !</a>⠀⠀,⠀⠀<a href="https://p4wsie.straw.page"hidden>strawpage !</a>
+ <a href="https://pronouns.cc/@sleepyyy" hidden>pronouns.cc !</a>⠀⠀,⠀⠀<a href="https://corvidz.straw.page"hidden>strawpage !</a>
 </p>
 <p align="center">
 ** the name crow is an online alias <br>
